@@ -1,0 +1,254 @@
+{
+	"work/the-watchful-leopard-1600": {
+		"width": 1600,
+		"height": 1280
+	},
+	"work/the-watchful-leopard-320": {
+		"width": 320,
+		"height": 256
+	},
+	"work/the-watchful-leopard-640": {
+		"width": 640,
+		"height": 512
+	},
+	"work/the-watchful-leopard-960": {
+		"width": 960,
+		"height": 768
+	},
+	"work/fishy-business-1600": {
+		"width": 1236,
+		"height": 1600
+	},
+	"work/fishy-business-320": {
+		"width": 320,
+		"height": 414
+	},
+	"work/fishy-business-640": {
+		"width": 640,
+		"height": 828
+	},
+	"work/fishy-business-960": {
+		"width": 960,
+		"height": 1242
+	},
+	"work/monster-house-1600": {
+		"width": 1029,
+		"height": 1600
+	},
+	"work/monster-house-320": {
+		"width": 320,
+		"height": 498
+	},
+	"work/monster-house-640": {
+		"width": 640,
+		"height": 996
+	},
+	"work/monster-house-960": {
+		"width": 960,
+		"height": 1493
+	},
+	"work/the-night-courier-1600": {
+		"width": 1600,
+		"height": 1600
+	},
+	"work/the-night-courier-320": {
+		"width": 320,
+		"height": 320
+	},
+	"work/the-night-courier-640": {
+		"width": 640,
+		"height": 640
+	},
+	"work/the-night-courier-960": {
+		"width": 960,
+		"height": 960
+	},
+	"work/when-the-birds-came-in-1600": {
+		"width": 703,
+		"height": 1008
+	},
+	"work/when-the-birds-came-in-320": {
+		"width": 320,
+		"height": 459
+	},
+	"work/when-the-birds-came-in-640": {
+		"width": 640,
+		"height": 918
+	},
+	"work/when-the-birds-came-in-960": {
+		"width": 703,
+		"height": 1008
+	},
+	"work/the-alchemist-1600": {
+		"width": 1512,
+		"height": 1600
+	},
+	"work/the-alchemist-320": {
+		"width": 320,
+		"height": 339
+	},
+	"work/the-alchemist-640": {
+		"width": 640,
+		"height": 677
+	},
+	"work/the-alchemist-960": {
+		"width": 960,
+		"height": 1016
+	},
+	"work/bearer-of-light-1600": {
+		"width": 1600,
+		"height": 1600
+	},
+	"work/bearer-of-light-320": {
+		"width": 320,
+		"height": 320
+	},
+	"work/bearer-of-light-640": {
+		"width": 640,
+		"height": 640
+	},
+	"work/bearer-of-light-960": {
+		"width": 960,
+		"height": 960
+	},
+	"work/the-ember-guardian-1600": {
+		"width": 1236,
+		"height": 1600
+	},
+	"work/the-ember-guardian-320": {
+		"width": 320,
+		"height": 414
+	},
+	"work/the-ember-guardian-640": {
+		"width": 640,
+		"height": 828
+	},
+	"work/the-ember-guardian-960": {
+		"width": 960,
+		"height": 1242
+	},
+	"work/falling-through-dreams-1600": {
+		"width": 1271,
+		"height": 1600
+	},
+	"work/falling-through-dreams-320": {
+		"width": 320,
+		"height": 403
+	},
+	"work/falling-through-dreams-640": {
+		"width": 640,
+		"height": 806
+	},
+	"work/falling-through-dreams-960": {
+		"width": 960,
+		"height": 1209
+	},
+	"work/the-hidden-grotto-1600": {
+		"width": 1215,
+		"height": 1600
+	},
+	"work/the-hidden-grotto-320": {
+		"width": 320,
+		"height": 421
+	},
+	"work/the-hidden-grotto-640": {
+		"width": 640,
+		"height": 843
+	},
+	"work/the-hidden-grotto-960": {
+		"width": 960,
+		"height": 1264
+	},
+	"work/the-moth-king-1600": {
+		"width": 1600,
+		"height": 1600
+	},
+	"work/the-moth-king-320": {
+		"width": 320,
+		"height": 320
+	},
+	"work/the-moth-king-640": {
+		"width": 640,
+		"height": 640
+	},
+	"work/the-moth-king-960": {
+		"width": 960,
+		"height": 960
+	},
+	"work/cub-of-curiosity-1600": {
+		"width": 1600,
+		"height": 1600
+	},
+	"work/cub-of-curiosity-320": {
+		"width": 320,
+		"height": 320
+	},
+	"work/cub-of-curiosity-640": {
+		"width": 640,
+		"height": 640
+	},
+	"work/cub-of-curiosity-960": {
+		"width": 960,
+		"height": 960
+	},
+	"work/the-hanging-bat-1600": {
+		"width": 1600,
+		"height": 1600
+	},
+	"work/the-hanging-bat-320": {
+		"width": 320,
+		"height": 320
+	},
+	"work/the-hanging-bat-640": {
+		"width": 640,
+		"height": 640
+	},
+	"work/the-hanging-bat-960": {
+		"width": 960,
+		"height": 960
+	},
+	"work/the-keeper-of-yarn-1600": {
+		"width": 1600,
+		"height": 1600
+	},
+	"work/the-keeper-of-yarn-320": {
+		"width": 320,
+		"height": 320
+	},
+	"work/the-keeper-of-yarn-640": {
+		"width": 640,
+		"height": 640
+	},
+	"work/the-keeper-of-yarn-960": {
+		"width": 960,
+		"height": 960
+	},
+	"work/the-framed-familiar-1600": {
+		"width": 1236,
+		"height": 1600
+	},
+	"work/the-framed-familiar-320": {
+		"width": 320,
+		"height": 414
+	},
+	"work/the-framed-familiar-640": {
+		"width": 640,
+		"height": 828
+	},
+	"work/the-framed-familiar-960": {
+		"width": 960,
+		"height": 1242
+	},
+	"lucie-portrait-900": {
+		"width": 600,
+		"height": 900
+	},
+	"mark-520": {
+		"width": 520,
+		"height": 347
+	},
+	"mark-128": {
+		"width": 128,
+		"height": 86
+	}
+}
