@@ -243,9 +243,17 @@
 		"width": 600,
 		"height": 900
 	},
+	"mark-900": {
+		"width": 747,
+		"height": 499
+	},
 	"mark-520": {
 		"width": 520,
 		"height": 347
+	},
+	"mark-360": {
+		"width": 360,
+		"height": 240
 	},
 	"mark-128": {
 		"width": 128,

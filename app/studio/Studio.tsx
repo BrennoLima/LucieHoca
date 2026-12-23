@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { Link, Outlet, useLocation } from 'react-router';
-import { profile } from '~/content';
+import { mark, profile } from '~/content';
 import { Moth } from '~/ui/Moth';
 import { useReveal } from '~/ui/useReveal';
 
@@ -23,7 +23,14 @@ export default function Studio() {
 			</a>
 			<header className='studio-bar'>
 				<Link to='/' className='studio-brand'>
-					<img src='/img/mark-128.webp' width={64} height={43} alt='' />
+					<img
+						src={mark.src}
+						srcSet={mark.webp}
+						sizes='(min-width: 48rem) 6rem, 4.5rem'
+						width={mark.width}
+						height={mark.height}
+						alt=''
+					/>
 					<span>{profile.name}</span>
 				</Link>
 				<nav aria-label='Main' className='studio-nav'>

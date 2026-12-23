@@ -61,7 +61,7 @@ function image(name: string, steps: number[], avif = true): Img {
 	};
 }
 
-export const mark = image('mark', [128, 520], false);
+export const mark = image('mark', [128, 360, 520, 900], false);
 export const portrait = image('lucie-portrait', [900]);
 
 export interface ProcessStep {

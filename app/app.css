@@ -210,8 +210,17 @@
 	text-decoration: none;
 }
 .studio-brand img {
-	width: 3.2rem;
+	width: 4.5rem;
 	height: auto;
+	transition: rotate 0.3s cubic-bezier(0.3, 0.7, 0.4, 1);
+}
+.studio-brand:hover img {
+	rotate: -4deg;
+}
+@media (min-width: 48rem) {
+	.studio-brand img {
+		width: 6rem;
+	}
 }
 .studio-nav {
 	margin-left: auto;
@@ -435,7 +444,7 @@
 	border: 3px solid var(--color-paper);
 	border-radius: 50%;
 	outline: 2px solid var(--color-plum);
-	background: var(--color-paper) var(--peek) var(--x) var(--y) / 400% no-repeat;
+	background: var(--color-paper) var(--x) var(--y) / 400% no-repeat;
 	box-shadow: 3px 3px 0 var(--color-plum);
 	opacity: 0;
 	scale: 0.6;
@@ -443,8 +452,10 @@
 		opacity 0.3s,
 		scale 0.35s cubic-bezier(0.3, 0.7, 0.4, 1);
 }
+/* The picture is only requested once someone hovers or focuses the card. */
 .card:hover .card-peek,
 .card:focus-visible .card-peek {
+	background-image: var(--peek);
 	opacity: 1;
 	scale: 1;
 }

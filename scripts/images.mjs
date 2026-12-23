@@ -63,7 +63,9 @@ const markTop = await sharp(await readFile(new URL('lucie-hoca-logo2.png', SRC))
 	.extract({ left: 0, top: 0, width: 900, height: 575 })
 	.toBuffer();
 const mark = await sharp(markTop).trim().toBuffer();
+await variant(mark, 'mark', 900, { avif: false });
 await variant(mark, 'mark', 520, { avif: false });
+await variant(mark, 'mark', 360, { avif: false });
 await variant(mark, 'mark', 128, { avif: false });
 
 // Open Graph card: the Alchemist on the left, the wordmark on parchment on the right.

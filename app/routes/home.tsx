@@ -89,7 +89,7 @@ export default function Home() {
 											aria-hidden='true'
 											style={
 												{
-													'--peek': `url('/img/work/${piece.slug}-640.webp')`,
+													'--peek': `image-set(url('/img/work/${piece.slug}-640.avif') type('image/avif'), url('/img/work/${piece.slug}-640.webp') type('image/webp'))`,
 													'--x': `${piece.details[0].x}%`,
 													'--y': `${piece.details[0].y}%`,
 												} as CSSProperties
