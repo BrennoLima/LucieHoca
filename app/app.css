@@ -22,6 +22,7 @@
 	--font-sans: 'Inter', 'Inter Fallback', ui-sans-serif, system-ui, sans-serif;
 	--font-serif: 'Cormorant Garamond', 'Cormorant Fallback', Georgia, serif;
 	--color-parchment: #f4efea;
+	--color-page: #f8f4fe;
 	--color-paper: #fbf8f3;
 	--color-ink: #2b1e35;
 	--color-plum: #3f2a4d;
@@ -43,7 +44,7 @@
 
 @layer base {
 	html {
-		background: var(--color-parchment);
+		background: var(--color-page);
 	}
 
 	body {
@@ -54,7 +55,7 @@
 		-webkit-font-smoothing: antialiased;
 		background:
 			radial-gradient(rgb(63 42 77 / 0.045) 1px, transparent 1.4px) 0 0 / 18px 18px,
-			var(--color-parchment);
+			var(--color-page);
 	}
 
 	a {
@@ -204,9 +205,9 @@
 	gap: 0.6rem;
 	font-family: var(--font-serif);
 	font-style: italic;
-	font-weight: 600;
-	font-size: 1.6rem;
-	color: var(--color-plum-soft);
+	font-weight: 700;
+	font-size: 1.75rem;
+	color: var(--color-plum);
 	text-decoration: none;
 }
 .studio-brand img {

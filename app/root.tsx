@@ -4,6 +4,7 @@ import type { Route } from './+types/root';
 import '@fontsource/cormorant-garamond/latin-500.css';
 import '@fontsource/cormorant-garamond/latin-500-italic.css';
 import '@fontsource/cormorant-garamond/latin-600-italic.css';
+import '@fontsource/cormorant-garamond/latin-700-italic.css';
 import '@fontsource/inter/latin-400.css';
 import '@fontsource/inter/latin-600.css';
 import interRegular from '@fontsource/inter/files/inter-latin-400-normal.woff2?url';
@@ -25,7 +26,7 @@ export function Layout({ children }: { children: ReactNode }) {
 			<head>
 				<meta charSet='utf-8' />
 				<meta name='viewport' content='width=device-width, initial-scale=1' />
-				<meta name='theme-color' content='#F4EFEA' />
+				<meta name='theme-color' content='#F8F4FE' />
 				<script dangerouslySetInnerHTML={{ __html: `document.documentElement.classList.add('js')` }} />
 				<Meta />
 				<Links />
